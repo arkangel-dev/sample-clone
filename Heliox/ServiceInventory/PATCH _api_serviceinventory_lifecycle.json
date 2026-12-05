@@ -1,0 +1,22 @@
+{
+  "id": "f3432f88-c286-4270-8a03-acab736a4da8",
+  "name": "PATCH /api/serviceinventory/lifecycle",
+  "request": {
+    "method": "patch",
+    "url": "{{baseUrl}}/api/serviceinventory/lifecycle",
+    "params": [],
+    "headers": [
+      {
+        "id": "f7efedfc-3851-4ab1-a341-0e42d3819db2",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"barringExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"activationExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"suspensionExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"status\": \"Active\",\n  \"identityType\": \"IMSI\",\n  \"subscriberIdentity\": \"string\"\n}"
+    }
+  }
+}

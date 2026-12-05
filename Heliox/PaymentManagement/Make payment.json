@@ -1,0 +1,22 @@
+{
+  "id": "ba6e1e5b-0d36-4995-8488-b7a57192decc",
+  "name": "Make payment",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/paymentmanagement/makepayment",
+    "params": [],
+    "headers": [
+      {
+        "id": "6c8aad65-dded-4892-9a93-6d1c34d9514b",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"accountId\": \"string\",\n  \"paymentType\": \"BillPayment\",\n  \"channel\": \"ocs\",\n  \"paymentMethodId\": \"CashRufiyaa\",\n  \"paymentSiteId\": 0,\n  \"currency\": \"MVR\",\n  \"cashierId\": \"Heliox\",\n  \"reference\": {\n    \"correlatorId\": \"string\",\n    \"authorizationCode\": \"string\"\n  },\n  \"items\": [\n    {\n      \"invoiceId\": \"string\",\n      \"referredType\": \"string\",\n      \"amount\": 0\n    }\n  ]\n}"
+    }
+  }
+}

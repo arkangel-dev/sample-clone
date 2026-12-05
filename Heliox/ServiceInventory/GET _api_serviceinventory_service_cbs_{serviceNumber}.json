@@ -1,0 +1,21 @@
+{
+  "id": "ea54abee-1744-4173-9c96-6e05b7eaddb8",
+  "name": "GET /api/serviceinventory/service/cbs/{serviceNumber}",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/serviceinventory/service/cbs/{serviceNumber}",
+    "params": [
+      {
+        "id": "c3b55a10-f6f9-477d-a616-65121dcb9fb4",
+        "key": "identityType",
+        "value": "1",
+        "description": "CBS identity type. Defaults to 1 (MSISDN). Use 2 for IMSI.",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

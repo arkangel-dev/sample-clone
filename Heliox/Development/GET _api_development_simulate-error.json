@@ -1,0 +1,13 @@
+{
+  "id": "06d54fc9-d7ba-416c-97a0-ed2630119409",
+  "name": "GET /api/development/simulate-error",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/development/simulate-error",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

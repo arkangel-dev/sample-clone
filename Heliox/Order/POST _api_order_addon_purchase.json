@@ -1,0 +1,22 @@
+{
+  "id": "ef989ffb-3717-4e0e-9a71-4f9a7e2cd08b",
+  "name": "POST /api/order/addon/purchase",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/order/addon/purchase",
+    "params": [],
+    "headers": [
+      {
+        "id": "4ec85f5d-2b79-4411-b3a4-e4e0458a6c6f",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"channel\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"primaryOffer\": \"string\",\n  \"bundleId\": [\n    0\n  ],\n  \"crmOfferId\": [\n    \"string\"\n  ],\n  \"contractType\": \"string\",\n  \"checkFund\": false,\n  \"directPurchase\": false,\n  \"amount\": 0,\n  \"isFeatured\": false,\n  \"providerRef\": \"string\"\n}"
+    }
+  }
+}

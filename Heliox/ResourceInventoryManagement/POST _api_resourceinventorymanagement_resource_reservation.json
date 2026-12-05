@@ -1,0 +1,22 @@
+{
+  "id": "f93e1dbd-cd92-4738-8d69-632dcbf6dd41",
+  "name": "POST /api/resourceinventorymanagement/resource/reservation",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/resourceinventorymanagement/resource/reservation",
+    "params": [],
+    "headers": [
+      {
+        "id": "8ae2c8f2-7c85-4dde-9a6b-bc0e12fa849a",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"channelName\": \"string\",\n  \"resourceType\": \"msisdn\",\n  \"resourceId\": \"string\",\n  \"reservationType\": \"short\",\n  \"reservedExpireTime\": \"string\",\n  \"reservedFor\": \"string\",\n  \"reservedReason\": \"string\",\n  \"operator\": \"string\"\n}"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "4cb64469-0079-40b4-8cb2-d1050a15afc0",
+  "name": "Create Billing Account",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/billingaccount",
+    "params": [],
+    "headers": [
+      {
+        "id": "dbc4f26f-608c-4ea5-a8ae-7d34849f5b5b",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"customerId\": \"string\",\n  \"id\": \"string\",\n  \"paymentType\": \"Prepaid\",\n  \"creditLimit\": 0,\n  \"contactAddress\": {\n    \"buildingName\": \"string\",\n    \"streetName\": \"string\",\n    \"districtName\": \"string\",\n    \"city\": \"string\",\n    \"postalCode\": \"string\",\n    \"stateName\": \"string\",\n    \"country\": \"string\"\n  },\n  \"contactName\": \"string\"\n}"
+    }
+  }
+}

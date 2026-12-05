@@ -1,0 +1,13 @@
+{
+  "id": "1a44530e-9192-4c12-8eea-a0363d1c4a9e",
+  "name": "GET /api/development/raw-cbs-billing-account/{billingAccountId}",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/development/raw-cbs-billing-account/{billingAccountId}",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "3fbc7d52-0f62-4411-b5e8-3975e024048d",
+  "name": "Apply Balance Adjustment",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/serviceinventory/balanceadjust",
+    "params": [],
+    "headers": [
+      {
+        "id": "1df4996c-a572-4f42-a507-4490beccf218",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"transactionDescription\": \"string\",\n  \"transactionId\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"adjustmentReasonCode\": \"string\",\n  \"channel\": \"string\",\n  \"balances\": [\n    {\n      \"transactionType\": \"Consume\",\n      \"amount\": 0,\n      \"balanceType\": \"string\",\n      \"balanceInstanceId\": \"string\",\n      \"expireTime\": \"2024-01-01T00:00:00Z\",\n      \"isNewBalance\": false\n    }\n  ]\n}"
+    }
+  }
+}

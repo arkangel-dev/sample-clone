@@ -1,0 +1,20 @@
+{
+  "id": "d81e1ea3-dd92-45b1-8863-2a141c92e4ba",
+  "name": "Get Billing Account by ID",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/billingaccount/{BillingAccountID}",
+    "params": [
+      {
+        "id": "d8bb4d4b-87f6-44ab-9606-d094b6b357e7",
+        "key": "showBalance",
+        "value": "true",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

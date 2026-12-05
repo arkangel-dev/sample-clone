@@ -1,0 +1,13 @@
+{
+  "id": "459ac246-4f65-432f-b942-2377265c0c54",
+  "name": "Get build information",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/health/info",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

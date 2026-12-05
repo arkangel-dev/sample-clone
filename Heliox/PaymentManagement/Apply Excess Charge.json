@@ -1,0 +1,22 @@
+{
+  "id": "af95e392-fe72-47d8-bda4-4720bce140e1",
+  "name": "Apply Excess Charge",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/paymentmanagement/debit",
+    "params": [],
+    "headers": [
+      {
+        "id": "f1f739d9-3b2b-48c5-9a24-490c20c7d44b",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"accountNumber\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"transactionDescription\": \"string\",\n  \"transactionId\": \"string\",\n  \"code\": \"string\",\n  \"amount\": 0,\n  \"chargeDate\": \"2024-01-01T00:00:00Z\",\n  \"chargeTime\": \"2024-01-01T00:00:00Z\"\n}"
+    }
+  }
+}

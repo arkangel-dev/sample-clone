@@ -1,0 +1,22 @@
+{
+  "id": "10b63d99-dba4-4bc4-bb9d-dd0cdb7a829e",
+  "name": "POST /api/security/2fa/invalidate",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/security/2fa/invalidate",
+    "params": [],
+    "headers": [
+      {
+        "id": "eee499bd-9e83-412a-bad7-563d0537fda9",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"reference\": \"string\"\n}"
+    }
+  }
+}

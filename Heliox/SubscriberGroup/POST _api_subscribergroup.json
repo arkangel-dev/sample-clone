@@ -1,0 +1,22 @@
+{
+  "id": "882a20ca-a9e9-4acb-8559-fb1cb3650022",
+  "name": "POST /api/subscribergroup",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/subscribergroup",
+    "params": [],
+    "headers": [
+      {
+        "id": "b410866c-1bf7-42d3-b50e-d7df6adbf504",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"groupId\": \"string\",\n  \"groupName\": \"string\",\n  \"accountId\": \"string\",\n  \"customerId\": \"string\",\n  \"primaryOfferingId\": \"string\"\n}"
+    }
+  }
+}

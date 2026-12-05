@@ -1,0 +1,35 @@
+{
+  "id": "f685a892-264d-4889-a89f-6fb977276c7e",
+  "name": "Query Billing Accounts",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/billingaccount",
+    "params": [
+      {
+        "id": "e4183556-749e-418c-b1db-c423ebab344e",
+        "key": "customerId",
+        "value": "string",
+        "description": "Customer ID to query",
+        "enabled": false
+      },
+      {
+        "id": "94df2467-2d4e-443f-b509-34456f8ca46a",
+        "key": "externalBillingAccountId",
+        "value": "string",
+        "description": "BA number to query",
+        "enabled": false
+      },
+      {
+        "id": "44f84b50-594b-4215-8856-2afdf06d33dd",
+        "key": "showBalance",
+        "value": "true",
+        "description": "Whether to include balance information in the response",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

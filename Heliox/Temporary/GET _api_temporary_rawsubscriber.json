@@ -1,0 +1,26 @@
+{
+  "id": "4d6aa21c-c787-488b-8652-c7faed076a09",
+  "name": "GET /api/temporary/rawsubscriber",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/temporary/rawsubscriber",
+    "params": [
+      {
+        "id": "12b880ad-661f-4621-8eda-3bdb0387f7a7",
+        "key": "identityNumber",
+        "value": "string",
+        "enabled": false
+      },
+      {
+        "id": "99e0decd-8709-4b45-be74-2aba5ac90411",
+        "key": "identityType",
+        "value": "1",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

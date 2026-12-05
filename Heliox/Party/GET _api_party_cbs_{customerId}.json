@@ -1,0 +1,13 @@
+{
+  "id": "26711ba3-9bbc-4745-a233-27968ddfb416",
+  "name": "GET /api/party/cbs/{customerId}",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/party/cbs/{customerId}",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

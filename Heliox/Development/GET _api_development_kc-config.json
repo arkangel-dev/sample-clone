@@ -1,0 +1,13 @@
+{
+  "id": "17031e3b-1b6f-4b47-9101-866762f1a071",
+  "name": "GET /api/development/kc-config",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/development/kc-config",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

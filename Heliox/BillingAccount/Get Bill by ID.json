@@ -1,0 +1,13 @@
+{
+  "id": "c6a25866-d678-4298-ab6c-4d4f626f52ef",
+  "name": "Get Bill by ID",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/billingaccount/{BillingAccountID}/bills/{BillID}",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

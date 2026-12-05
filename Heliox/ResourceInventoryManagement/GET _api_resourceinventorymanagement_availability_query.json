@@ -1,0 +1,81 @@
+{
+  "id": "ba204501-52d7-43ae-8681-6193d65b3575",
+  "name": "GET /api/resourceinventorymanagement/availability/query",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/resourceinventorymanagement/availability/query",
+    "params": [
+      {
+        "id": "85e79bcc-4fa7-40bb-86f6-046aa2ecbb82",
+        "key": "pattern",
+        "value": "string",
+        "description": "Wildcard pattern. Examples: 7* = STARTS_WITH, *7* = CONTAINS, *7 = ENDS_WITH, 7787969 = EQUALS.\nFor STARTS_WITH and EQUALS, 960 is auto-prefixed if not already present.",
+        "enabled": false
+      },
+      {
+        "id": "82e58e68-8b2a-49be-bd83-85799fe6bfb9",
+        "key": "channelName",
+        "value": "Heliox",
+        "enabled": false
+      },
+      {
+        "id": "c3578bfa-f162-478d-a004-7f10fdb47a36",
+        "key": "telephoneNumberSpecification",
+        "value": "MSISDN",
+        "description": "MSISDN or SMS Short Code. Default: MSISDN.",
+        "enabled": false
+      },
+      {
+        "id": "e9f6d461-9418-4ea0-aa72-d1384551c9f3",
+        "key": "numberCategory",
+        "value": "Standard Number",
+        "enabled": false
+      },
+      {
+        "id": "a4edb395-b2a5-4059-b46d-6d0c867e723f",
+        "key": "niceNumberCategory",
+        "value": "string",
+        "description": "Required if numberCategory is nice. Values: A, B, P, S",
+        "enabled": false
+      },
+      {
+        "id": "de33b1fc-6b04-445d-90c0-4ab0f0722f43",
+        "key": "smsShortCodeType",
+        "value": "string",
+        "description": "Shared or Dedicated. Used when telephoneNumberSpecification is SMS Short Code.",
+        "enabled": false
+      },
+      {
+        "id": "d743536b-267a-45ca-8b25-57bb50c4a353",
+        "key": "amount",
+        "value": "5",
+        "description": "Number of results to return. Default: 5, max: 500.",
+        "enabled": false
+      },
+      {
+        "id": "3de07097-0ee1-40d6-92e1-e4975f075ee5",
+        "key": "availability",
+        "value": "true",
+        "description": "True = available only, False = unavailable only. Default: true.",
+        "enabled": false
+      },
+      {
+        "id": "62d874fb-db0b-4126-a67d-533459cf0949",
+        "key": "accountId",
+        "value": "string",
+        "description": "If provided, returns Reserved/Transitional numbers for this account.",
+        "enabled": false
+      },
+      {
+        "id": "0fbe239f-60f0-4dcd-a0d8-0a431f687093",
+        "key": "operator",
+        "value": "Heliox",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

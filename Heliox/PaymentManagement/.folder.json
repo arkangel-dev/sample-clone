@@ -1,0 +1,13 @@
+{
+  "id": "7fad9155-2fa4-4b9d-b67e-b15d1be40537",
+  "name": "PaymentManagement",
+  "order": [
+    "62ee119c-4c7a-4368-b62c-dbfb6c8c1022",
+    "3d18215d-c918-4bd3-a741-ce264275c920",
+    "d8984d04-d2a4-4c59-a145-503d40860c04",
+    "ba6e1e5b-0d36-4995-8488-b7a57192decc",
+    "9f8b94df-d98f-40c7-b62e-c06dcc549c92",
+    "af95e392-fe72-47d8-bda4-4720bce140e1",
+    "b39d0073-5563-42ca-82bd-fde0aee79171"
+  ]
+}

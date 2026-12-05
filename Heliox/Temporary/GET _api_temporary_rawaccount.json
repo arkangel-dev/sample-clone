@@ -1,0 +1,20 @@
+{
+  "id": "3e25e586-1990-4c5a-b8fd-7b46319be59d",
+  "name": "GET /api/temporary/rawaccount",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/temporary/rawaccount",
+    "params": [
+      {
+        "id": "d769e03c-f50c-4ea2-89bc-734908b67b1b",
+        "key": "accountId",
+        "value": "string",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

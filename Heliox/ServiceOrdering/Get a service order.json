@@ -1,0 +1,28 @@
+{
+  "id": "ebee8e34-3a09-437c-8f4e-6956c3d589e5",
+  "name": "Get a service order",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/serviceordering/serviceorder",
+    "params": [
+      {
+        "id": "09825cfa-f8c1-4451-8d15-5ba766cd4cdb",
+        "key": "InternalServiceId",
+        "value": "string",
+        "description": "Internal service ID. This will yeild more detailed information",
+        "enabled": false
+      },
+      {
+        "id": "a2bb55d9-9b77-402c-b54c-83dd7f0ea0d0",
+        "key": "ExternalServiceId",
+        "value": "string",
+        "description": "External service ID. This will yield less detailed information, only status",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

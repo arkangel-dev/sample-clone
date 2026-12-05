@@ -1,0 +1,13 @@
+{
+  "id": "6efe5266-e1f1-490d-9948-aeba62aad8da",
+  "name": "GET /api/development/my-roles",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/development/my-roles",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

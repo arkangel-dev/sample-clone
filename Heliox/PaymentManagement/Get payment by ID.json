@@ -1,0 +1,13 @@
+{
+  "id": "3d18215d-c918-4bd3-a741-ce264275c920",
+  "name": "Get payment by ID",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/paymentmanagement/query/{BillingAccountId}/payments/{PaymentId}",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

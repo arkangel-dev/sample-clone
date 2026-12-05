@@ -1,0 +1,26 @@
+{
+  "id": "a26195e8-ad06-42ec-8a56-817bcdcfc084",
+  "name": "GET /api/temporary/rawfreeunits",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/temporary/rawfreeunits",
+    "params": [
+      {
+        "id": "1ecc668e-4c0a-42c6-b92f-1e26fc602fc3",
+        "key": "primaryIdentity",
+        "value": "string",
+        "enabled": false
+      },
+      {
+        "id": "a2f17a5e-7a3e-46be-910f-83c49f034bef",
+        "key": "accurateQuery",
+        "value": "true",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

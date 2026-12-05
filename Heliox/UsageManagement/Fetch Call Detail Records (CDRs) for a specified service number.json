@@ -1,0 +1,59 @@
+{
+  "id": "da1d0799-3490-48bb-a8b6-30361912d3f5",
+  "name": "Fetch Call Detail Records (CDRs) for a specified service number",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/usagemanagement/cdr/{servicenumber}",
+    "params": [
+      {
+        "id": "53ec06d2-aa6d-4548-9ac4-223e1aad2638",
+        "key": "From",
+        "value": "2026-04-01T00:00:00Z",
+        "enabled": false
+      },
+      {
+        "id": "312f8ea9-9205-4b77-bcac-c9ceae8aef88",
+        "key": "To",
+        "value": "2026-05-30T00:00:00Z",
+        "enabled": false
+      },
+      {
+        "id": "4c5aeb65-5a4d-4743-a662-71dd4a21c524",
+        "key": "Page",
+        "value": "0",
+        "enabled": false
+      },
+      {
+        "id": "2e8a2cd2-14d7-47e8-b6ea-7608ef6c339d",
+        "key": "PageSize",
+        "value": "0",
+        "enabled": false
+      },
+      {
+        "id": "d4ac7a2b-29cd-4c56-9650-b071ff8139bd",
+        "key": "Category",
+        "value": "[\"Voice\"]",
+        "description": "Filter CDR data by service category. Service category refers to the broad classification of services associated with a CDR entry,\nMultiple service categories can be specified to retrieve CDR data for various categories in a single query",
+        "enabled": false
+      },
+      {
+        "id": "6029f489-e961-443f-9d46-c105c31e0aea",
+        "key": "HelioxCategory",
+        "value": "[\"Other\"]",
+        "description": "Filter CDR data by Heliox category. Heliox category refers to the specific classification of services used internally by Heliox.\nThis is mapped to the corresponding CBS service categories internally by the system.",
+        "enabled": false
+      },
+      {
+        "id": "27c12cde-6af9-49e5-a1f3-d2940733d585",
+        "key": "ServiceType",
+        "value": "[\"Unknown\"]",
+        "description": "Filter CDR data by service type. Service type refers to the specific type of service associated with a CDR entry, \nsuch as on-net voice, off-net SMS, internet access, etc. \nMultiple service types can be specified to retrieve CDR data for various services in a single query.",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d37d0dec-e777-4a0c-8252-dee19f2b239d",
+  "name": "Create Individual Customer",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/party/cbs/individual",
+    "params": [],
+    "headers": [
+      {
+        "id": "ed43c5bc-d670-443c-bfa6-f38e3f1ad9bc",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"@type\": \"string\",\n  \"address\": {\n    \"buildingName\": \"string\",\n    \"streetName\": \"string\",\n    \"districtName\": \"string\",\n    \"city\": \"string\",\n    \"postalCode\": \"string\",\n    \"stateName\": \"string\",\n    \"country\": \"string\"\n  },\n  \"addressId\": \"string\",\n  \"customerProperties\": {},\n  \"customerCode\": \"string\",\n  \"id\": \"string\"\n}"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "79f09ed0-28f8-4248-a537-d599a1e7b7e6",
+  "name": "PATCH /api/subscribergroup/members/{msisdn}/shortnumber",
+  "request": {
+    "method": "patch",
+    "url": "{{baseUrl}}/api/subscribergroup/members/{msisdn}/shortnumber",
+    "params": [
+      {
+        "id": "302eb1ae-28b9-4312-bf17-4dae2e7d2c3a",
+        "key": "groupId",
+        "value": "string",
+        "enabled": false
+      }
+    ],
+    "headers": [
+      {
+        "id": "5b6df5fa-25a9-4abc-9bdc-63a3d4d054df",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"shortCode\": \"string\"\n}"
+    }
+  }
+}

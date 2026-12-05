@@ -1,0 +1,22 @@
+{
+  "id": "abbba5c8-6c32-4982-920f-d3c99ecc8ff2",
+  "name": "POST /api/resourceinventorymanagement/resource/validation",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/resourceinventorymanagement/resource/validation",
+    "params": [],
+    "headers": [
+      {
+        "id": "3cb2b2e4-10fe-43a7-8c3e-d66980e98656",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"channelName\": \"string\",\n  \"resourceType\": \"msisdn\",\n  \"resourceId\": \"string\",\n  \"isPortIn\": \"string\",\n  \"operator\": \"string\"\n}"
+    }
+  }
+}

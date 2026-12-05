@@ -1,0 +1,22 @@
+{
+  "id": "4d690f19-67ed-479c-be52-49b7b4d91801",
+  "name": "POST /api/order/check",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/order/check",
+    "params": [],
+    "headers": [
+      {
+        "id": "112fbe9e-0058-4043-8b2d-e4e16ce31a5f",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"orderId\": \"string\"\n}"
+    }
+  }
+}

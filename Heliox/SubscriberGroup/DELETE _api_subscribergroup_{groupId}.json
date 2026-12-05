@@ -1,0 +1,13 @@
+{
+  "id": "8fe22de5-5ba3-440b-8d5b-36f40b1cb214",
+  "name": "DELETE /api/subscribergroup/{groupId}",
+  "request": {
+    "method": "delete",
+    "url": "{{baseUrl}}/api/subscribergroup/{groupId}",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

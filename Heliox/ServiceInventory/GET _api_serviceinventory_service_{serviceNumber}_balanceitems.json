@@ -1,0 +1,13 @@
+{
+  "id": "ce7d887f-cfef-463d-8d0e-96e55e94c362",
+  "name": "GET /api/serviceinventory/service/{serviceNumber}/balanceitems",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/serviceinventory/service/{serviceNumber}/balanceitems",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

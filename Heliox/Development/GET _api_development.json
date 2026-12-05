@@ -1,0 +1,13 @@
+{
+  "id": "331b7943-83a1-4305-a337-832a647b8522",
+  "name": "GET /api/development",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/development",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

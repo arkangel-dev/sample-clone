@@ -1,0 +1,13 @@
+{
+  "id": "9987a5ad-08e5-42ad-9c18-290748c23f4d",
+  "name": "GET /api/viewdata/customerview/{msisdn}/balanceitems",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/viewdata/customerview/{msisdn}/balanceitems",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

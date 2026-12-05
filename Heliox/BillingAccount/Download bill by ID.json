@@ -1,0 +1,13 @@
+{
+  "id": "d7cb69db-c9ad-45bd-a523-6729f76f74f6",
+  "name": "Download bill by ID",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/billingaccount/{BillingAccountID}/bills/{BillID}/download",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

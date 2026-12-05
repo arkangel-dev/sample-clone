@@ -1,0 +1,22 @@
+{
+  "id": "edda467a-6001-4e93-8127-5327b2471311",
+  "name": "Create a new service order",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/temporary/serviceorder",
+    "params": [],
+    "headers": [
+      {
+        "id": "873f55bd-7067-432f-a6c5-ebba629306f0",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "null"
+    }
+  }
+}

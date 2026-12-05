@@ -1,0 +1,26 @@
+{
+  "id": "7c4b9d8c-887e-4ca7-9e2b-6ff50135486a",
+  "name": "GET /api/serviceinventory/lifecycle",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/serviceinventory/lifecycle",
+    "params": [
+      {
+        "id": "5284a275-374f-4c5d-9d00-7fd9eb0cdf3c",
+        "key": "SubscriberIdentity",
+        "value": "9607299078",
+        "enabled": false
+      },
+      {
+        "id": "90ae72b8-6059-44a3-8fed-3d10691d2625",
+        "key": "PrimaryIdentity",
+        "value": "string",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2de05a23-7531-430d-9664-dd915f0bf716",
+  "name": "GET /api/subscribergroup/{groupId}/members",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/subscribergroup/{groupId}/members",
+    "params": [
+      {
+        "id": "a68baf4f-60c8-401e-bc6a-11b20e0fcf2e",
+        "key": "begin",
+        "value": "0",
+        "enabled": false
+      },
+      {
+        "id": "6a86109e-6017-4e8a-984e-69bbadb18ea2",
+        "key": "fetch",
+        "value": "100",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

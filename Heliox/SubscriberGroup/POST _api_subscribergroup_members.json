@@ -1,0 +1,22 @@
+{
+  "id": "d656dfb6-2ff1-4a02-99ea-695368de5a20",
+  "name": "POST /api/subscribergroup/members",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/subscribergroup/members",
+    "params": [],
+    "headers": [
+      {
+        "id": "9b6ca605-4b7a-4afc-99c9-6a8d489dc587",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"groupId\": \"string\",\n  \"msisdn\": \"string\",\n  \"shortCode\": \"string\",\n  \"memberType\": \"string\",\n  \"subscriberClass\": \"Cbs\"\n}"
+    }
+  }
+}

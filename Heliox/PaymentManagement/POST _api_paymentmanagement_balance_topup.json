@@ -1,0 +1,22 @@
+{
+  "id": "d8984d04-d2a4-4c59-a145-503d40860c04",
+  "name": "POST /api/paymentmanagement/balance/topup",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/paymentmanagement/balance/topup",
+    "params": [],
+    "headers": [
+      {
+        "id": "8ecb98ea-e44b-4362-9a6b-829babf815e3",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"amount\": 0,\n  \"rechargeSerialNo\": \"string\",\n  \"rechargeChannelId\": \"string\",\n  \"msisdn\": \"string\",\n  \"payType\": \"string\"\n}"
+    }
+  }
+}

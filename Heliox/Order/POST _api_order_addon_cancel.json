@@ -1,0 +1,22 @@
+{
+  "id": "ee90b585-ce4a-4e67-a909-89545e49ddf8",
+  "name": "POST /api/order/addon/cancel",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/order/addon/cancel",
+    "params": [],
+    "headers": [
+      {
+        "id": "3989f008-1060-4b1a-a68b-84a943d90540",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"offerIds\": [\n    \"string\"\n  ],\n  \"channel\": \"string\"\n}"
+    }
+  }
+}

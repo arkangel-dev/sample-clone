@@ -1,0 +1,22 @@
+{
+  "id": "b24de3b5-2118-4593-ab09-0752de5e86e8",
+  "name": "POST /api/offer/intent",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/offer/intent",
+    "params": [],
+    "headers": [
+      {
+        "id": "6ef85b13-dca8-4560-bdec-1f1b7272d997",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"channel\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"bundleId\": 0,\n  \"contractType\": \"string\",\n  \"directPurchase\": false,\n  \"amount\": 0,\n  \"source\": \"string\",\n  \"intent\": \"string\"\n}"
+    }
+  }
+}

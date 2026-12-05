@@ -1,0 +1,20 @@
+{
+  "id": "69c519ca-ec0d-47a7-96b2-bb46be1620df",
+  "name": "DELETE /api/subscribergroup/members/{msisdn}",
+  "request": {
+    "method": "delete",
+    "url": "{{baseUrl}}/api/subscribergroup/members/{msisdn}",
+    "params": [
+      {
+        "id": "25b50e2a-1cf2-41d0-86d9-45759c0876cd",
+        "key": "groupId",
+        "value": "string",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

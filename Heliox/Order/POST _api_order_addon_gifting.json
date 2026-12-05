@@ -1,0 +1,22 @@
+{
+  "id": "e3a0d465-8ee1-4ee5-b178-55aec326fde4",
+  "name": "POST /api/order/addon/gifting",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/order/addon/gifting",
+    "params": [],
+    "headers": [
+      {
+        "id": "63cbe104-5975-472d-b951-defb35eff8f1",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"channel\": \"string\",\n  \"sender\": \"string\",\n  \"receiver\": \"string\",\n  \"offerId\": \"string\",\n  \"contractType\": \"string\",\n  \"checkFund\": false\n}"
+    }
+  }
+}

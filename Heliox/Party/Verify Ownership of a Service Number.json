@@ -1,0 +1,20 @@
+{
+  "id": "3f2b2ca3-80e5-42fc-8455-688b520fcbcf",
+  "name": "Verify Ownership of a Service Number",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/party/verify-ownership/{serviceNumber}/{identityValue}",
+    "params": [
+      {
+        "id": "3135a401-2ad3-42c7-b1d9-0e03b1f1d339",
+        "key": "identityType",
+        "value": "NationalId",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

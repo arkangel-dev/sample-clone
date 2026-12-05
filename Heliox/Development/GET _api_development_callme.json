@@ -1,0 +1,13 @@
+{
+  "id": "5cc73a39-276a-426f-aec4-70abf188d852",
+  "name": "GET /api/development/callme",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/development/callme",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

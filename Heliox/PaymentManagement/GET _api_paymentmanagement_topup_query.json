@@ -1,0 +1,50 @@
+{
+  "id": "b39d0073-5563-42ca-82bd-fde0aee79171",
+  "name": "GET /api/paymentmanagement/topup/query",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/paymentmanagement/topup/query",
+    "params": [
+      {
+        "id": "ca146c45-705f-4b03-84e7-2bf2951f19bc",
+        "key": "StartDate",
+        "value": "2024-01-01T00:00:00Z",
+        "enabled": false
+      },
+      {
+        "id": "f9760f47-1d52-490d-912d-fc416f404c86",
+        "key": "EndDate",
+        "value": "2024-01-01T00:00:00Z",
+        "enabled": false
+      },
+      {
+        "id": "26711bb6-9296-4b84-8963-39263fe855f9",
+        "key": "Page",
+        "value": "0",
+        "enabled": false
+      },
+      {
+        "id": "b18a6174-5212-4834-bd9a-84469294f0ff",
+        "key": "PageSize",
+        "value": "0",
+        "enabled": false
+      },
+      {
+        "id": "96624925-9920-44fa-b9ff-38a83c8b871a",
+        "key": "Msisdn",
+        "value": "string",
+        "enabled": false
+      },
+      {
+        "id": "b195631d-607d-4337-9989-52e71aa4bfa9",
+        "key": "BillingAccountId",
+        "value": "string",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

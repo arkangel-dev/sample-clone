@@ -1,0 +1,51 @@
+{
+  "id": "c4dd7c18-ca70-491f-9036-87de7b749f4c",
+  "name": "Get Billing Account Bills",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/billingaccount/{BillingAccountID}/bills",
+    "params": [
+      {
+        "id": "488beb84-4ff2-413f-ba23-76f5877417aa",
+        "key": "Status",
+        "value": "Open",
+        "enabled": false
+      },
+      {
+        "id": "bd46eda5-5361-41f8-ba73-5edc2d79a995",
+        "key": "StartDate",
+        "value": "2024-01-01T00:00:00Z",
+        "enabled": false
+      },
+      {
+        "id": "c456e776-7d74-44a2-a0ae-f16446f8d0d9",
+        "key": "EndDate",
+        "value": "2024-01-01T00:00:00Z",
+        "enabled": false
+      },
+      {
+        "id": "764371e7-afa7-4045-aa27-0b21ef0d215e",
+        "key": "BillingCycleId",
+        "value": "20260301",
+        "enabled": false
+      },
+      {
+        "id": "63ffdb5f-8e3f-4ae8-be14-7d8de862b1c3",
+        "key": "Limit",
+        "value": "0",
+        "description": "Maximum number of bills to return. If not specified, all bills within the specified date range or billing cycle will be returned.",
+        "enabled": false
+      },
+      {
+        "id": "9c9baad6-6229-4f64-91c2-74b7b54bf7d5",
+        "key": "IsCrmAccount",
+        "value": "false",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

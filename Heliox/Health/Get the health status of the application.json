@@ -1,0 +1,13 @@
+{
+  "id": "ad5b7de5-0f71-4199-9ba2-dad9a6857e01",
+  "name": "Get the health status of the application",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/health/ready",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

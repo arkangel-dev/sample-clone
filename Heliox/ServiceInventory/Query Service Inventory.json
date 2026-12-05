@@ -1,0 +1,35 @@
+{
+  "id": "dbe7c589-1d03-4f53-b3d8-30a936818eb2",
+  "name": "Query Service Inventory",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/serviceinventory",
+    "params": [
+      {
+        "id": "b6b0953a-03e5-447f-9ebc-32babac4245d",
+        "key": "customerid",
+        "value": "string",
+        "description": "Customer account ID to query",
+        "enabled": false
+      },
+      {
+        "id": "3431e740-a331-422b-bbdd-448ddaec4064",
+        "key": "billingaccountid",
+        "value": "string",
+        "description": "Billing account ID to query. If this is provided, the query will return details of this specific billing account.",
+        "enabled": false
+      },
+      {
+        "id": "e90209c6-905a-4e35-ab98-836ecb156c6f",
+        "key": "enrichwithservicedetails",
+        "value": "false",
+        "description": "If true, the response will include detailed information about the services under each billing account, such as service names, SKUs, and statuses. \nIf false, only basic billing account information will be returned. Enabling this option will increase response time unless cached results are available.",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

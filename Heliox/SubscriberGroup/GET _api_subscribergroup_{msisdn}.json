@@ -1,0 +1,13 @@
+{
+  "id": "40dfcbef-de97-4dd7-bfa4-fe53422ded00",
+  "name": "GET /api/subscribergroup/{msisdn}",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/subscribergroup/{msisdn}",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

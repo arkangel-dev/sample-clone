@@ -1,0 +1,22 @@
+{
+  "id": "7f204754-fbc8-4668-a31d-ade570f96f1d",
+  "name": "POST /api/offer/eligibility",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/offer/eligibility",
+    "params": [],
+    "headers": [
+      {
+        "id": "35764304-01c0-4a91-94fd-4c1b6d6b8c56",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"channel\": \"string\",\n  \"sourceChannel\": \"string\",\n  \"exclusiveOnly\": false,\n  \"primaryOffer\": \"string\",\n  \"showFeatured\": false\n}"
+    }
+  }
+}

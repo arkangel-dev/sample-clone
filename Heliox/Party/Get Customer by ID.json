@@ -1,0 +1,13 @@
+{
+  "id": "da26ee03-8359-416b-be0f-70773e48fed6",
+  "name": "Get Customer by ID",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/party/{customerId}",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "5c2bcf1c-d234-4f7f-9067-7dd71f728d09",
+  "name": "POST /api/serviceinventory/subscriberstatus",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/serviceinventory/subscriberstatus",
+    "params": [],
+    "headers": [
+      {
+        "id": "a759d8cb-6327-4043-923b-4872d4384492",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"identityType\": \"SUBID\",\n  \"subscriberIdentity\": \"string\",\n  \"managementStatusOperation\": \"ChangeToActive\"\n}"
+    }
+  }
+}

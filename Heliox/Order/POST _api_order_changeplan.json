@@ -1,0 +1,22 @@
+{
+  "id": "6d6047a4-db27-4741-a075-04029a94d39b",
+  "name": "POST /api/order/changeplan",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/order/changeplan",
+    "params": [],
+    "headers": [
+      {
+        "id": "b15c677f-c7a2-4789-b7f5-ca6a74061e51",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"CustomerType\": \"string\",\n  \"channel\": \"string\",\n  \"oldPackageName\": \"string\",\n  \"oldPlanName\": \"string\",\n  \"newPackageName\": \"string\",\n  \"newPlanName\": \"string\",\n  \"primaryOffer\": \"string\",\n  \"payType\": \"string\"\n}"
+    }
+  }
+}

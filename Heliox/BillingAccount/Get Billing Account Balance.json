@@ -1,0 +1,13 @@
+{
+  "id": "2af06857-74d3-4bc8-af8b-41f17874b16f",
+  "name": "Get Billing Account Balance",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/billingaccount/{BillingAccountID}/balances",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

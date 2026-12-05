@@ -1,0 +1,20 @@
+{
+  "id": "60d88e77-90e9-468b-a71e-52c3f3833a4a",
+  "name": "GET /api/viewdata/genericeligibility/{serviceNumber}",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/viewdata/genericeligibility/{serviceNumber}",
+    "params": [
+      {
+        "id": "ebd55678-d5a4-42b9-bff6-510895c7c7af",
+        "key": "identityType",
+        "value": "1",
+        "enabled": false
+      }
+    ],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

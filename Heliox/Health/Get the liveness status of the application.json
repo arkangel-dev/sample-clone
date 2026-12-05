@@ -1,0 +1,13 @@
+{
+  "id": "ba0c4ec8-b5c8-4867-9d8b-de95da977c3b",
+  "name": "Get the liveness status of the application",
+  "request": {
+    "method": "get",
+    "url": "{{baseUrl}}/api/health/live",
+    "params": [],
+    "headers": [],
+    "body": {
+      "mode": "none"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d9b875b4-1647-4e3b-b037-43abfb6de644",
+  "name": "POST /api/communication/sms",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/communication/sms",
+    "params": [],
+    "headers": [
+      {
+        "id": "a7abe4e4-e9ad-434e-b01d-54b19ba08568",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"number\": \"7336258\",\n  \"sender\": \"Heliox\",\n  \"message\": \"Hi, this is a message sent from Heliox!\"\n}"
+    }
+  }
+}

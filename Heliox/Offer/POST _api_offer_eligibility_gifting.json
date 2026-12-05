@@ -1,0 +1,22 @@
+{
+  "id": "38ad8095-ffe6-4f9c-b83a-90d5a6e5df90",
+  "name": "POST /api/offer/eligibility/gifting",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/offer/eligibility/gifting",
+    "params": [],
+    "headers": [
+      {
+        "id": "69295647-e796-4668-8444-3db511bfb43f",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"channel\": \"string\",\n  \"sourceChannel\": \"string\"\n}"
+    }
+  }
+}

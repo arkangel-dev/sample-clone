@@ -1,0 +1,22 @@
+{
+  "id": "f45b4806-dccf-402f-9d47-87555a9d570c",
+  "name": "POST /api/security/2fa/validate",
+  "request": {
+    "method": "post",
+    "url": "{{baseUrl}}/api/security/2fa/validate",
+    "params": [],
+    "headers": [
+      {
+        "id": "6790c8be-c65c-47cd-a5fb-6bd884ea9842",
+        "key": "Content-Type",
+        "value": "application/json",
+        "enabled": true
+      }
+    ],
+    "body": {
+      "mode": "raw",
+      "rawContentType": "json",
+      "rawContent": "{\n  \"reference\": \"string\",\n  \"code\": \"string\"\n}"
+    }
+  }
+}
