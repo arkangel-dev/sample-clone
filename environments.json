@@ -1,3 +1,9 @@
 {
-  "environments": []
+  "environments": [
+    {
+      "id": "54df1352-8233-49c0-97d5-e5f3d7c62ee5",
+      "name": "New Environment",
+      "variables": []
+    }
+  ]
 }
