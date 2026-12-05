@@ -3,22 +3,8 @@
   "name": "Query Billing Accounts",
   "request": {
     "method": "get",
-    "url": "{{baseUrl}}/api/billingaccount/demo/Hahah",
+    "url": "{{baseUrl}}/api/billingaccount/demo/Hahah?customerId=string&externalBillingAccountId=string",
     "params": [
-      {
-        "id": "e4183556-749e-418c-b1db-c423ebab344e",
-        "key": "customerId",
-        "value": "string",
-        "enabled": false,
-        "description": "Customer ID to query"
-      },
-      {
-        "id": "94df2467-2d4e-443f-b509-34456f8ca46a",
-        "key": "externalBillingAccountId",
-        "value": "string",
-        "enabled": false,
-        "description": "BA number to query"
-      },
       {
         "id": "44f84b50-594b-4215-8856-2afdf06d33dd",
         "key": "showBalance",
@@ -31,6 +17,15 @@
     "body": {
       "mode": "none"
     },
-    "queryParamDetails": []
+    "queryParamDetails": [
+      {
+        "id": "e4183556-749e-418c-b1db-c423ebab344e",
+        "description": "Customer ID to query"
+      },
+      {
+        "id": "94df2467-2d4e-443f-b509-34456f8ca46a",
+        "description": "BA number to query"
+      }
+    ]
   }
 }
