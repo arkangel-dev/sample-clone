@@ -33,22 +33,22 @@
         "id": "d4ac7a2b-29cd-4c56-9650-b071ff8139bd",
         "key": "Category",
         "value": "[\"Voice\"]",
-        "description": "Filter CDR data by service category. Service category refers to the broad classification of services associated with a CDR entry,\nMultiple service categories can be specified to retrieve CDR data for various categories in a single query",
-        "enabled": false
+        "enabled": false,
+        "description": "Filter CDR data by service category. Service category refers to the broad classification of services associated with a CDR entry,\nMultiple service categories can be specified to retrieve CDR data for various categories in a single query"
       },
       {
         "id": "6029f489-e961-443f-9d46-c105c31e0aea",
         "key": "HelioxCategory",
         "value": "[\"Other\"]",
-        "description": "Filter CDR data by Heliox category. Heliox category refers to the specific classification of services used internally by Heliox.\nThis is mapped to the corresponding CBS service categories internally by the system.",
-        "enabled": false
+        "enabled": false,
+        "description": "Filter CDR data by Heliox category. Heliox category refers to the specific classification of services used internally by Heliox.\nThis is mapped to the corresponding CBS service categories internally by the system."
       },
       {
         "id": "27c12cde-6af9-49e5-a1f3-d2940733d585",
         "key": "ServiceType",
         "value": "[\"Unknown\"]",
-        "description": "Filter CDR data by service type. Service type refers to the specific type of service associated with a CDR entry, \nsuch as on-net voice, off-net SMS, internet access, etc. \nMultiple service types can be specified to retrieve CDR data for various services in a single query.",
-        "enabled": false
+        "enabled": false,
+        "description": "Filter CDR data by service type. Service type refers to the specific type of service associated with a CDR entry, \nsuch as on-net voice, off-net SMS, internet access, etc. \nMultiple service types can be specified to retrieve CDR data for various services in a single query."
       }
     ],
     "headers": [],

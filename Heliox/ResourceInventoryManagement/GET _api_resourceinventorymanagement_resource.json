@@ -9,15 +9,15 @@
         "id": "1e165bde-8170-49be-bd0b-e006d2c864f9",
         "key": "resourceType",
         "value": "ip",
-        "description": "The type of resource to search for (msisdn, sim, sms, fixed, ip, apn).",
-        "enabled": false
+        "enabled": false,
+        "description": "The type of resource to search for (msisdn, sim, sms, fixed, ip, apn)."
       },
       {
         "id": "a55d5686-8c24-49e6-9a4a-513e4332cd85",
         "key": "resourceId",
         "value": "string",
-        "description": "MSISDN number, ICCID, SMS Short Code, or Fixed Number.",
-        "enabled": false
+        "enabled": false,
+        "description": "MSISDN number, ICCID, SMS Short Code, or Fixed Number."
       },
       {
         "id": "e30e5a45-d868-4f91-bfa8-90df401e7609",

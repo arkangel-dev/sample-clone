@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"channel\": \"string\",\n  \"sourceChannel\": \"string\"\n}"
+      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"channel\": \"string\",\n  \"sourceChannel\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

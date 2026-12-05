@@ -9,8 +9,8 @@
         "id": "4f627b80-c199-4d61-9832-9e7c56871d32",
         "key": "includeCancelledSubscriptions",
         "value": "false",
-        "description": "If set to true, the response will include cancelled subscriptions as well",
-        "enabled": false
+        "enabled": false,
+        "description": "If set to true, the response will include cancelled subscriptions as well"
       }
     ],
     "headers": [],

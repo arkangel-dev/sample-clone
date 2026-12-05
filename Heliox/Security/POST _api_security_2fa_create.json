@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"destination\": \"9607336258\",\n  \"channel\": \"Sms\",\n  \"purpose\": \"Dhiraagu Mobile App\",\n  \"expirySeconds\": 300,\n  \"singleUse\": true,\n  \"codeSize\": 5,\n  \"alphanumeric\": false,\n  \"autofillTarget\": \"Chromium\",\n  \"hashLineDomain\": \"string\",\n  \"androidHashId\": \"string\"\n}"
+      "rawContent": "{\n  \"destination\": \"9607336258\",\n  \"channel\": \"Sms\",\n  \"purpose\": \"Dhiraagu Mobile App\",\n  \"expirySeconds\": 300,\n  \"singleUse\": true,\n  \"codeSize\": 5,\n  \"alphanumeric\": false,\n  \"autofillTarget\": \"Chromium\",\n  \"hashLineDomain\": \"string\",\n  \"androidHashId\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

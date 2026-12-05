@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"channelName\": \"string\",\n  \"resourceType\": \"msisdn\",\n  \"resourceId\": \"string\",\n  \"reservationType\": \"short\",\n  \"reservedExpireTime\": \"string\",\n  \"reservedFor\": \"string\",\n  \"reservedReason\": \"string\",\n  \"operator\": \"string\"\n}"
+      "rawContent": "{\n  \"channelName\": \"string\",\n  \"resourceType\": \"msisdn\",\n  \"resourceId\": \"string\",\n  \"reservationType\": \"short\",\n  \"reservedExpireTime\": \"string\",\n  \"reservedFor\": \"string\",\n  \"reservedReason\": \"string\",\n  \"operator\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

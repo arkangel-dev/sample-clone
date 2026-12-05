@@ -9,15 +9,15 @@
         "id": "09825cfa-f8c1-4451-8d15-5ba766cd4cdb",
         "key": "InternalServiceId",
         "value": "string",
-        "description": "Internal service ID. This will yeild more detailed information",
-        "enabled": false
+        "enabled": false,
+        "description": "Internal service ID. This will yeild more detailed information"
       },
       {
         "id": "a2bb55d9-9b77-402c-b54c-83dd7f0ea0d0",
         "key": "ExternalServiceId",
         "value": "string",
-        "description": "External service ID. This will yield less detailed information, only status",
-        "enabled": false
+        "enabled": false,
+        "description": "External service ID. This will yield less detailed information, only status"
       }
     ],
     "headers": [],

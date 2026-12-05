@@ -9,15 +9,15 @@
         "id": "1cad5c08-e86f-4038-aa5d-42d66387302b",
         "key": "StartDate",
         "value": "2025-01-01T00:00:00",
-        "description": "Start date of the payment query",
-        "enabled": false
+        "enabled": false,
+        "description": "Start date of the payment query"
       },
       {
         "id": "e2e8ed24-e502-441e-ba64-2e0454c63897",
         "key": "EndDate",
         "value": "2026-12-31T00:00:00",
-        "description": "End date of the payment query",
-        "enabled": false
+        "enabled": false,
+        "description": "End date of the payment query"
       }
     ],
     "headers": [],

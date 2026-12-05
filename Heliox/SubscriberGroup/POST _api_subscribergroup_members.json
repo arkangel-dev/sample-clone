@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"groupId\": \"string\",\n  \"msisdn\": \"string\",\n  \"shortCode\": \"string\",\n  \"memberType\": \"string\",\n  \"subscriberClass\": \"Cbs\"\n}"
+      "rawContent": "{\n  \"groupId\": \"string\",\n  \"msisdn\": \"string\",\n  \"shortCode\": \"string\",\n  \"memberType\": \"string\",\n  \"subscriberClass\": \"Cbs\"\n}",
+      "rawContentType": "json"
     }
   }
 }

@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"groupId\": \"string\",\n  \"groupName\": \"string\",\n  \"accountId\": \"string\",\n  \"customerId\": \"string\",\n  \"primaryOfferingId\": \"string\"\n}"
+      "rawContent": "{\n  \"groupId\": \"string\",\n  \"groupName\": \"string\",\n  \"accountId\": \"string\",\n  \"customerId\": \"string\",\n  \"primaryOfferingId\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

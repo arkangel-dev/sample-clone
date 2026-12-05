@@ -9,15 +9,15 @@
         "id": "9dd1d441-0e15-4895-a4dd-a2faad3ab414",
         "key": "queryType",
         "value": "CID",
-        "description": "Method to query the customer",
-        "enabled": false
+        "enabled": false,
+        "description": "Method to query the customer"
       },
       {
         "id": "8ba91d3f-f913-43a5-ad85-b1c562166182",
         "key": "queryValue",
         "value": "31922",
-        "description": "Value to query the customer with. Should be either NationalID or CustomerID based on the queryType",
-        "enabled": false
+        "enabled": false,
+        "description": "Value to query the customer with. Should be either NationalID or CustomerID based on the queryType"
       }
     ],
     "headers": [],

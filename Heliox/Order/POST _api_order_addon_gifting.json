@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"channel\": \"string\",\n  \"sender\": \"string\",\n  \"receiver\": \"string\",\n  \"offerId\": \"string\",\n  \"contractType\": \"string\",\n  \"checkFund\": false\n}"
+      "rawContent": "{\n  \"channel\": \"string\",\n  \"sender\": \"string\",\n  \"receiver\": \"string\",\n  \"offerId\": \"string\",\n  \"contractType\": \"string\",\n  \"checkFund\": false\n}",
+      "rawContentType": "json"
     }
   }
 }

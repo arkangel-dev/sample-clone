@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "null"
+      "rawContent": "null",
+      "rawContentType": "json"
     }
   }
 }

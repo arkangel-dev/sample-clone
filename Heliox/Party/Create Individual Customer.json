@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"@type\": \"string\",\n  \"address\": {\n    \"buildingName\": \"string\",\n    \"streetName\": \"string\",\n    \"districtName\": \"string\",\n    \"city\": \"string\",\n    \"postalCode\": \"string\",\n    \"stateName\": \"string\",\n    \"country\": \"string\"\n  },\n  \"addressId\": \"string\",\n  \"customerProperties\": {},\n  \"customerCode\": \"string\",\n  \"id\": \"string\"\n}"
+      "rawContent": "{\n  \"@type\": \"string\",\n  \"address\": {\n    \"buildingName\": \"string\",\n    \"streetName\": \"string\",\n    \"districtName\": \"string\",\n    \"city\": \"string\",\n    \"postalCode\": \"string\",\n    \"stateName\": \"string\",\n    \"country\": \"string\"\n  },\n  \"addressId\": \"string\",\n  \"customerProperties\": {},\n  \"customerCode\": \"string\",\n  \"id\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

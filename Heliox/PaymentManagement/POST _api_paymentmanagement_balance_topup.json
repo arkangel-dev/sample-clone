@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"amount\": 0,\n  \"rechargeSerialNo\": \"string\",\n  \"rechargeChannelId\": \"string\",\n  \"msisdn\": \"string\",\n  \"payType\": \"string\"\n}"
+      "rawContent": "{\n  \"amount\": 0,\n  \"rechargeSerialNo\": \"string\",\n  \"rechargeChannelId\": \"string\",\n  \"msisdn\": \"string\",\n  \"payType\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

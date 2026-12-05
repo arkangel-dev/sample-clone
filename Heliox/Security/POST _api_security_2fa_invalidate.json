@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"reference\": \"string\"\n}"
+      "rawContent": "{\n  \"reference\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

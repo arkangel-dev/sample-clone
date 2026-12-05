@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"barringExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"activationExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"suspensionExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"status\": \"Active\",\n  \"identityType\": \"IMSI\",\n  \"subscriberIdentity\": \"string\"\n}"
+      "rawContent": "{\n  \"barringExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"activationExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"suspensionExpiryDate\": \"2024-01-01T00:00:00Z\",\n  \"status\": \"Active\",\n  \"identityType\": \"IMSI\",\n  \"subscriberIdentity\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

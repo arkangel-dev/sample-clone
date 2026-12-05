@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"channel\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"bundleId\": 0,\n  \"contractType\": \"string\",\n  \"directPurchase\": false,\n  \"amount\": 0,\n  \"source\": \"string\",\n  \"intent\": \"string\"\n}"
+      "rawContent": "{\n  \"channel\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"bundleId\": 0,\n  \"contractType\": \"string\",\n  \"directPurchase\": false,\n  \"amount\": 0,\n  \"source\": \"string\",\n  \"intent\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

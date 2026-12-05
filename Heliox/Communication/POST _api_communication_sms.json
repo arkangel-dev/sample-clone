@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"number\": \"7336258\",\n  \"sender\": \"Heliox\",\n  \"message\": \"Hi, this is a message sent from Heliox!\"\n}"
+      "rawContent": "{\n  \"number\": \"7336258\",\n  \"sender\": \"Heliox\",\n  \"message\": \"Hi, this is a message sent from Heliox!\"\n}",
+      "rawContentType": "json"
     }
   }
 }

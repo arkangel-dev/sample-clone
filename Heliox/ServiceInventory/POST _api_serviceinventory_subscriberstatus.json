@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"identityType\": \"SUBID\",\n  \"subscriberIdentity\": \"string\",\n  \"managementStatusOperation\": \"ChangeToActive\"\n}"
+      "rawContent": "{\n  \"identityType\": \"SUBID\",\n  \"subscriberIdentity\": \"string\",\n  \"managementStatusOperation\": \"ChangeToActive\"\n}",
+      "rawContentType": "json"
     }
   }
 }

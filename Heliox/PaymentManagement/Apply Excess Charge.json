@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"accountNumber\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"transactionDescription\": \"string\",\n  \"transactionId\": \"string\",\n  \"code\": \"string\",\n  \"amount\": 0,\n  \"chargeDate\": \"2024-01-01T00:00:00Z\",\n  \"chargeTime\": \"2024-01-01T00:00:00Z\"\n}"
+      "rawContent": "{\n  \"accountNumber\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"transactionDescription\": \"string\",\n  \"transactionId\": \"string\",\n  \"code\": \"string\",\n  \"amount\": 0,\n  \"chargeDate\": \"2024-01-01T00:00:00Z\",\n  \"chargeTime\": \"2024-01-01T00:00:00Z\"\n}",
+      "rawContentType": "json"
     }
   }
 }

@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"orderId\": \"string\"\n}"
+      "rawContent": "{\n  \"orderId\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

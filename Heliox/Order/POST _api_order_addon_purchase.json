@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"channel\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"primaryOffer\": \"string\",\n  \"bundleId\": [\n    0\n  ],\n  \"crmOfferId\": [\n    \"string\"\n  ],\n  \"contractType\": \"string\",\n  \"checkFund\": false,\n  \"directPurchase\": false,\n  \"amount\": 0,\n  \"isFeatured\": false,\n  \"providerRef\": \"string\"\n}"
+      "rawContent": "{\n  \"channel\": \"string\",\n  \"serviceNumber\": \"string\",\n  \"primaryOffer\": \"string\",\n  \"bundleId\": [\n    0\n  ],\n  \"crmOfferId\": [\n    \"string\"\n  ],\n  \"contractType\": \"string\",\n  \"checkFund\": false,\n  \"directPurchase\": false,\n  \"amount\": 0,\n  \"isFeatured\": false,\n  \"providerRef\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

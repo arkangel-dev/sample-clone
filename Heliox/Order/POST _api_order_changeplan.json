@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"CustomerType\": \"string\",\n  \"channel\": \"string\",\n  \"oldPackageName\": \"string\",\n  \"oldPlanName\": \"string\",\n  \"newPackageName\": \"string\",\n  \"newPlanName\": \"string\",\n  \"primaryOffer\": \"string\",\n  \"payType\": \"string\"\n}"
+      "rawContent": "{\n  \"serviceNumber\": \"string\",\n  \"CustomerType\": \"string\",\n  \"channel\": \"string\",\n  \"oldPackageName\": \"string\",\n  \"oldPlanName\": \"string\",\n  \"newPackageName\": \"string\",\n  \"newPlanName\": \"string\",\n  \"primaryOffer\": \"string\",\n  \"payType\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }

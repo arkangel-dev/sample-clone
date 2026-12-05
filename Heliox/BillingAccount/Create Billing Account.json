@@ -15,8 +15,8 @@
     ],
     "body": {
       "mode": "raw",
-      "rawContentType": "json",
-      "rawContent": "{\n  \"customerId\": \"string\",\n  \"id\": \"string\",\n  \"paymentType\": \"Prepaid\",\n  \"creditLimit\": 0,\n  \"contactAddress\": {\n    \"buildingName\": \"string\",\n    \"streetName\": \"string\",\n    \"districtName\": \"string\",\n    \"city\": \"string\",\n    \"postalCode\": \"string\",\n    \"stateName\": \"string\",\n    \"country\": \"string\"\n  },\n  \"contactName\": \"string\"\n}"
+      "rawContent": "{\n  \"customerId\": \"string\",\n  \"id\": \"string\",\n  \"paymentType\": \"Prepaid\",\n  \"creditLimit\": 0,\n  \"contactAddress\": {\n    \"buildingName\": \"string\",\n    \"streetName\": \"string\",\n    \"districtName\": \"string\",\n    \"city\": \"string\",\n    \"postalCode\": \"string\",\n    \"stateName\": \"string\",\n    \"country\": \"string\"\n  },\n  \"contactName\": \"string\"\n}",
+      "rawContentType": "json"
     }
   }
 }
