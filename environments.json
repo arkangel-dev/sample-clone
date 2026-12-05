@@ -8,10 +8,15 @@
           "id": "4efcf1ec-4016-4351-9803-2666f7a41c70",
           "key": "baseUrl",
           "value": "https://google.com",
-          "description": "",
-          "enabled": true
+          "enabled": true,
+          "description": ""
         }
       ]
+    },
+    {
+      "id": "d241079a-4d08-4a02-8bfc-21ecf1d27571",
+      "name": "New Environment",
+      "variables": []
     }
   ]
 }
