@@ -3,7 +3,7 @@
   "name": "Query Billing Accounts",
   "request": {
     "method": "get",
-    "url": "{{baseUrl}}/api/billingaccount/demo",
+    "url": "{{baseUrl}}/api/billingaccount/demo/Hahah",
     "params": [
       {
         "id": "e4183556-749e-418c-b1db-c423ebab344e",
