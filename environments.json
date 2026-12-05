@@ -15,7 +15,17 @@
     },
     {
       "id": "d241079a-4d08-4a02-8bfc-21ecf1d27571",
-      "name": "New Environment",
+      "name": "Production",
+      "variables": []
+    },
+    {
+      "id": "676dbdea-06bb-4b1a-8dc3-4f69276e27cf",
+      "name": "Staging",
+      "variables": []
+    },
+    {
+      "id": "59992650-20d0-49ca-8453-1fb391601d07",
+      "name": "Local Environment",
       "variables": []
     }
   ]
