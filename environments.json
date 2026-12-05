@@ -2,8 +2,16 @@
   "environments": [
     {
       "id": "54df1352-8233-49c0-97d5-e5f3d7c62ee5",
-      "name": "New Environment",
-      "variables": []
+      "name": "Development",
+      "variables": [
+        {
+          "id": "4efcf1ec-4016-4351-9803-2666f7a41c70",
+          "key": "baseUrl",
+          "value": "https://google.com",
+          "description": "",
+          "enabled": true
+        }
+      ]
     }
   ]
 }
